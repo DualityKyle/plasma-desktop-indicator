@@ -1,6 +1,6 @@
 # Minimal Desktop Indicator
 
-***NOTE: Now functional on Plasma 6.x***
+***NOTE: This project is no longer maintained - Please see [Advanced Desktop Indicator](https://github.com/DualityKyle/advanced-desktop-indicator) for new updates!***
 
 An indicator/switcher for your virtual desktops/workspaces (also known as a "pager"), which shows the amount of virtual desktops available, and highlights the current one - all using simple unicode text characters.
 
